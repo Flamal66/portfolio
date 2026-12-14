@@ -30,6 +30,11 @@ Application de bureau pour organiser les affectations hebdomadaires de chauffeur
 
 [GitHub](https://github.com/Flamal66/Planner)
 
+### RAG
+Pipeline RAG en Python appliqué à une base documentaire : chargement et découpage des fichiers, recherche de passages avec BM25, puis génération de réponses contextualisées avec Qwen3-0.6B. Le projet comprend aussi une évaluation de la qualité de la recherche avec Recall@k.
+
+[GitHub](https://github.com/Flamal66/RAG)
+
 ## JavaScript / React
 
 ### Cookera

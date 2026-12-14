@@ -31,6 +31,11 @@ A desktop application for organizing weekly driver assignments. It manages shift
 
 [GitHub](https://github.com/Flamal66/Planner)
 
+### RAG
+A Python RAG pipeline built around a document knowledge base: it loads and chunks files, retrieves relevant passages using BM25, then generates context-aware answers with Qwen3-0.6B. The project also evaluates retrieval quality using Recall@k.
+
+[GitHub](https://github.com/Flamal66/RAG)
+
 ## JavaScript / React
 
 ### Cookera
